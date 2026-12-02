@@ -1,4 +1,9 @@
-# The Extensible Service Proxy #
+# [DEPRECATED] The Extensible Service Proxy #
+
+> [!WARNING]
+> **Deprecated — Use at Your Own Risk:** Extensible Service Proxy v1 (ESPv1) is **deprecated** and no longer actively maintained. No new features, bug fixes, or security patches will be released for this repository or the `1.x` container images (`gcr.io/endpoints-release/endpoints-runtime:1*` and `gcr.io/endpoints-release/endpoints-runtime-secure:1*`). Do not use ESPv1 for new deployments, and continue using existing `1.x` images strictly at your own risk.
+>
+> Please migrate to **[Extensible Service Proxy V2 (ESPv2)](https://github.com/GoogleCloudPlatform/esp-v2)** by following the official migration guides for **[OpenAPI](https://cloud.google.com/endpoints/docs/openapi/migrate-to-esp-v2)** or **[gRPC](https://cloud.google.com/endpoints/docs/grpc/migrate-to-esp-v2)**.
 
 Extensible Service Proxy, a.k.a. ESP is a proxy which enables API management
 capabilities for JSON/REST or gRPC API services. The current implementation is
